@@ -1,24 +1,32 @@
-# Masters_ML
+# Masters_ML – Machine Learning Algorithms
 
-A collection of hands-on implementations of fundamental Machine Learning algorithms using Python, covering supervised learning techniques and practical Jupyter Notebook exercises.
+This repository contains practical implementations of fundamental Machine Learning algorithms using Python and Jupyter Notebook. It covers both supervised and unsupervised learning techniques through hands-on exercises and experiments.
 
-## Algorithms Covered
+## 1. Supervised Learning
 
-1. **Logistic Regression** - A supervised learning algorithm used for classification tasks.
-2. **K-Nearest Neighbours (KNN)** - Makes predictions based on the nearest data points.
-3. **Decision Tree** - Uses a tree-like structure to make predictions.
-4. **Random Forest** - Combines multiple decision trees to improve prediction performance.
-5. **Naive Bayes** - A probabilistic classification algorithm based on Bayes' theorem.
+Supervised learning algorithms learn from labelled data to make predictions or classify new observations.
 
-## Project Structure
+| No. | Algorithm | Notebook |
+|---|---|---|
+| 01 | Logistic Regression | 01_logistic_regression |
+| 02 | K-Nearest Neighbours (KNN) | 02_k_nearest_neighbours |
+| 03 | Decision Tree | 03_decision_tree |
+| 04 | Random Forest | 04_random_forest |
+| 05 | Naive Bayes | 05_naive_bayes |
 
-- 01_logistic_regression
-- 02_k_nearest_neighbours
-- 03_decision_tree
-- 04_random_forest
-- 05_naive_bayes
+## 2. Unsupervised Learning
 
-## Technologies Used
+Unsupervised learning algorithms identify patterns, structures, and relationships in data without labelled target variables.
+
+| No. | Algorithms | Notebook |
+|---|---|---|
+| 01 | K-Means and Gaussian Mixture Models (GMM) | 01_wine_kmeans_gmm |
+| 02 | K-Means and Hierarchical Clustering | 02_breast_cancer_kmeans_hierarchical |
+| 03 | Hierarchical and Spectral Clustering | 03_digits_hierarchical_spectral |
+| 04 | DBSCAN and Spectral Clustering | 04_two_moons_dbscan_spectral |
+| 05 | Gaussian Mixture Models (GMM) and DBSCAN | 05_diabetes_gmm_dbscan |
+
+## Technologies and Libraries
 
 - Python
 - Jupyter Notebook
@@ -27,27 +35,46 @@ A collection of hands-on implementations of fundamental Machine Learning algorit
 - Matplotlib
 - Scikit-learn
 
-## Installation
+## Getting Started
 
-Clone the repository:
+### 1. Clone the repository
 
 ```bash
 git clone https://github.com/YopaNelly/Masters_ML.git
+```
+
+### 2. Navigate to the project directory
+
+```bash
 cd Masters_ML
 ```
 
-Install the required libraries:
+### 3. Install the required libraries
 
 ```bash
 pip install numpy pandas matplotlib scikit-learn jupyter
 ```
 
-Launch Jupyter Notebook:
+### 4. Launch Jupyter Notebook
 
 ```bash
 jupyter notebook
 ```
 
-## Purpose
+## Repository Objectives
 
-This repository documents practical learning and implementation of fundamental Machine Learning algorithms.
+- Understand fundamental Machine Learning concepts.
+- Implement different supervised learning algorithms.
+- Explore unsupervised learning and clustering techniques.
+- Practise data analysis and model evaluation.
+- Develop practical Machine Learning skills using Python.
+
+## Author
+
+**YOPA Nelly**
+
+GitHub: [@YopaNelly](https://github.com/YopaNelly)
+
+---
+
+*This repository is a continuous learning journey into Machine Learning.*
