@@ -31,22 +31,22 @@ A collection of hands-on implementations of fundamental Machine Learning algorit
 
 Clone the repository:
 
-\`\`\`bash
+```bash
 git clone https://github.com/YopaNelly/Masters_ML.git
 cd Masters_ML
-\`\`\`
+```
 
 Install the required libraries:
 
-\`\`\`bash
+```bash
 pip install numpy pandas matplotlib scikit-learn jupyter
-\`\`\`
+```
 
 Launch Jupyter Notebook:
 
-\`\`\`bash
+```bash
 jupyter notebook
-\`\`\`
+```
 
 ## Purpose
 
